@@ -12,6 +12,12 @@ https://cad.onshape.com/documents/47a40ae316cf2c739bc150f3/w/eacdad07cdafa9c4f1c
 
 Printables Link: https://www.printables.com/model/1783012-drone-sbc-attachment
 
+BOM
+| Item | Quantity | Description | Estimated Amazon Price (USD) |
+| :--- | :---: | :--- | :---: |
+| PLA or PETG Filament (15g) | 15 g | Estimated material used for all 3D printed parts | $0.30 |
+| Velcro Straps (optional) | 2 | Used for strapping | $4.99 (pack) |
+
 Features:
 -Versatile and universal mounting "D" Shaped Hooks 
 -Raspberry pi standoffs
